@@ -148,7 +148,6 @@ a:hover {
 }
 
 /* Sections */
-
 section {
   padding-top: 4vh; /* space between each section */
   height: 96vh; /* 100vh total with padding-top */
@@ -162,7 +161,6 @@ section {
 }
 
 /* Profile Section */
-
 #profile {
   display: flex;
   justify-content: center;
@@ -205,4 +203,10 @@ p {
   justify-content: center;
   margin-top: 1rem;
   gap: 1rem;
+}
+
+/* Icons */
+.icon {
+  cursor: pointer;
+  height: 2rem;
 }
